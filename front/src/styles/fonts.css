@@ -1,0 +1,67 @@
+/* ================= ROBOTO ================= */
+
+/* 400 Regular */
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/roboto-v50-cyrillic_latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 500 Medium */
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/roboto-v50-cyrillic_latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 700 Bold */
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/roboto-v50-cyrillic_latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ================= UNBOUNDED ================= */
+
+/* 400 Regular */
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/unbounded-v12-cyrillic_latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 500 Medium */
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/unbounded-v12-cyrillic_latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 600 SemiBold */
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/unbounded-v12-cyrillic_latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 700 Bold */
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/unbounded-v12-cyrillic_latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

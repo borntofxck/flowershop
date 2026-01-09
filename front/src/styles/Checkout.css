@@ -1,0 +1,142 @@
+/* Checkout.css */
+.checkout-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Unbounded', sans-serif;
+  color: #111;
+}
+
+.checkout-page h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s forwards;
+}
+
+.alert {
+  padding: 12px 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s 0.2s forwards;
+}
+
+/* ======== TABLE ======== */
+.cart-table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.cart-table th {
+  background-color: #f7f7f7;
+  font-weight: 600;
+}
+
+.cart-table tr:hover {
+  background-color: #fafafa;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+/* ======== BUTTONS ======== */
+.checkout-btn {
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #111, #333);
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+  margin-left: auto;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.checkout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(135deg, #333, #555);
+}
+
+.checkout-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== ANIMATIONS ======== */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  .checkout-page h2 {
+    font-size: 28px;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    font-size: 14px;
+    padding: 10px 12px;
+    color : #272626;
+  }
+
+  .total {
+    font-size: 18px;
+  }
+
+  .checkout-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 480px) {
+  .checkout-page {
+    padding: 30px 15px;
+  }
+}

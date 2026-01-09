@@ -1,0 +1,171 @@
+.AuthForm {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 100vh;        
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+
+  background-image: url('../assets/img/blackFlowersback.webp'); 
+  background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  position: relative;
+  font-family: 'Roboto', sans-serif;
+}
+
+.AuthForm::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 0;
+}
+
+.auth_form_container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 360px;   
+  background: rgba(255,255,255,0.95);
+  padding: 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth_form_container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.2);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formtext {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.formtext span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.formtext p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.login-form input {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.login-form input:focus {
+  border-color: #148a63;
+  box-shadow: 0 0 0 2px rgba(20, 138, 99, 0.25);
+}
+
+.login-button {
+  padding: 16px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.login-button:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+.login-button:active {
+  transform: translateY(1px);
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 1024px) {
+  .AuthForm {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 768px) {
+  .auth_form_container {
+    padding: 35px 25px;
+    max-width: 320px;
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .AuthForm {
+    background-position: top center;
+    background-size: cover;
+  }
+
+  .auth_form_container {
+    width: 90%;
+    padding: 30px 20px;
+    border-radius: 14px;
+  }
+
+  .formtext span {
+    font-size: 20px;
+  }
+
+  .login-form {
+    gap: 15px;
+  }
+}
+@media (max-width: 360px) {
+  .auth_form_container {
+    padding: 25px 15px;
+  }
+
+  .login-button {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-link a {
+  color: #ff497c;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.register-link a:hover {
+  color: #ff6fa5;
+  text-decoration: underline;
+}

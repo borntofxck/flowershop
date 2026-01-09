@@ -1,0 +1,124 @@
+/* Useful.css */
+.useful-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: 'Unbounded', sans-serif;
+  color: #111;
+  line-height: 1.6;
+}
+
+.useful-page h1 {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.useful-page p {
+  font-size: 18px;
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* ======== TIPS SECTION ======== */
+.tips {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 25px 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tips:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.tips h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.tips ul {
+  padding-left: 20px;
+}
+
+.tips li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* ======== ARTICLES SECTION ======== */
+.articles {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.articles article {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.articles article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.articles h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.articles h3 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.articles p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 768px) {
+  .useful-page h1 {
+    font-size: 28px;
+  }
+
+  .tips h2,
+  .articles h2 {
+    font-size: 24px;
+  }
+
+  .articles h3 {
+    font-size: 20px;
+  }
+
+  .tips li,
+  .articles p {
+    font-size: 15px;
+  }
+
+  .tips,
+  .articles article {
+    padding: 20px 15px;
+  }
+}
+@media (max-width: 480px) {
+  .useful-page {
+    padding: 30px 15px;
+  }
+}

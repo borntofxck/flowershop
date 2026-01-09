@@ -1,0 +1,67 @@
+.notfound-page {
+  background: #f0f2f5;
+}
+
+
+.notfound-hero {
+  padding: 60px 20px;
+}
+
+.notfound-path {
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.notfound-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 18px 0 10px;
+  flex-wrap: wrap;
+}
+
+
+.notfound-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  max-width: 320px;
+}
+
+.notfound-link {
+  color: #ff497c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.notfound-link:hover {
+  text-decoration: underline;
+}
+
+.notfound-section {
+  padding: 40px 20px 80px;
+}
+
+
+.notfound-help {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.notfound-contacts {
+  max-width: 520px;
+  width: 100%;
+}
+
+
+@media (max-width: 768px) {
+  .notfound-hero {
+    padding: 40px 16px;
+  }
+
+  .notfound-actions {
+    gap: 12px;
+  }
+}
